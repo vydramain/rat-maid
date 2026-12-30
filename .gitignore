@@ -66,3 +66,8 @@ compile_commands.json
 # Build folder
 [Bb]uild
 ./src/build
+
+# 3dmppc-polymer and Godot output
+.mppcburn/
+/.godot/
+/builds/
